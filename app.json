@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Closet.AI",
+    "slug": "closet-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-image-picker"
+    ]
+  }
+}
